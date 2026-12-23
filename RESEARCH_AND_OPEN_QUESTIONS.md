@@ -26,6 +26,9 @@
 - How will battery state-of-health and temperature be monitored?
 - Can propulsion airflow be shared with electronics cooling without compromising flight?
 - Which components need independent heatsinks or cooling paths?
+- Can lightweight flexible or segmented photovoltaic cells provide a net energy benefit when their mass, mounting, MPPT electronics, shading and charging losses are included?
+- Would a solar-powered docking station deliver more useful daily energy than PV carried by the aircraft?
+- What realistic solar energy yield is available at the intended South African location and across seasons?
 
 ## D. Perception and autonomy
 
@@ -50,6 +53,7 @@
 - How will charging contacts be protected from debris, moisture and misalignment?
 - How can docking failure leave the vehicle in a safe state?
 - What modules should be replaceable without dismantling the full sphere?
+- Can the docking station incorporate stationary PV, and what storage, charge-control and grid-backup arrangement is appropriate?
 
 ## G. Legal, ethical and operational
 
@@ -62,3 +66,5 @@
 ## H. Evidence standard
 
 Every research answer should record the question, source, date accessed, assumptions, uncertainty, test method and resulting decision. Distinguish manufacturer claims, independent measurements, simulations and verified test results. Do not convert a promising concept into a design decision without evidence.
+
+See [Solar Power Research](SOLAR_POWER_RESEARCH.md) for the dedicated PV feasibility study.
