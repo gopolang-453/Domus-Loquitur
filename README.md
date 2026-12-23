@@ -27,8 +27,9 @@ The long-term vision is a smooth spherical companion with a circular expressive 
 5. Smart-home and custom appliance integration.
 6. Autonomous docking, charging and thermal management.
 7. Security, privacy, safety and mission authorisation.
+8. Optional solar energy generation on the aircraft and/or at its docking station, subject to mass and net-energy feasibility.
 
-The preferred central-lift propulsion concept with additional directional thrust is an unproven hypothesis. The feasibility work must compare alternatives and quantify mass, thrust, power, stability, noise, heat and control authority.
+The preferred central-lift propulsion concept with additional directional thrust is an unproven hypothesis. The feasibility work must compare alternatives and quantify mass, thrust, power, stability, noise, heat and control authority. Solar generation is also an open research option, not a promised source of continuous flight power.
 
 ## Documentation
 
@@ -42,6 +43,7 @@ The preferred central-lift propulsion concept with additional directional thrust
 - [Development roadmap](DEVELOPMENT_ROADMAP.md)
 - [Safety and regulations](SAFETY_AND_REGULATIONS.md)
 - [Research and open questions](RESEARCH_AND_OPEN_QUESTIONS.md)
+- [Solar power research](SOLAR_POWER_RESEARCH.md)
 - [Architectural decisions](DECISIONS.md)
 
 ## Development sequence
@@ -53,7 +55,7 @@ Each phase depends on evidence and a safety review. No delivery date or final ca
 ## First five research priorities
 
 1. Feasibility of spherical propulsion and full directional control.
-2. Realistic mass, power, battery endurance and safe reserve.
+2. Realistic mass, power, battery endurance and safe reserve, including the net contribution (if any) from solar generation.
 3. SACAA classification and permissions for intended South African operations.
 4. Human safety, guarding and failure-mode mitigation.
 5. Thermal management without compromising propulsion or stability.
