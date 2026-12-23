@@ -55,3 +55,11 @@ This file records current project-level decisions. Proposed decisions are not pr
 ## Change process
 
 Add a decision ID, date, status, context, options considered, decision, rationale, consequences and evidence. Do not silently rewrite accepted decisions; supersede them with a new entry.
+
+
+## D-011 — Solar generation remains an open feasibility option
+**Status:** Open pending quantitative analysis  
+**Date:** 2026-12-23  
+**Decision:** Investigate lightweight onboard photovoltaic cells and a separate solar-powered docking station. Do not select either arrangement or assume a flight-endurance benefit until realistic energy yield, installed mass, conversion losses, seasonal conditions and safety are quantified.  
+**Reason:** Solar generation may supplement Patrick's energy supply, but airborne PV competes with propulsion mass and usable surface area. A stationary dock may support a larger array without adding mass to the aircraft.  
+**Consequences:** Compare no-solar, onboard-PV, solar-dock and hybrid configurations. Preserve the required flight-battery reserve in every case. See [Solar Power Research](SOLAR_POWER_RESEARCH.md).
